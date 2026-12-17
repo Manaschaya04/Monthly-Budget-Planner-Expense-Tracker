@@ -18,28 +18,29 @@ A MERN stack application that helps users plan their monthly income, allocate bu
 
 ## 🛠️ Technologies Used
 
-**Frontend**
+### Frontend
 - React.js
 - Vite
 - CSS
 - Axios
 
-**Backend**
+### Backend
 - Node.js
 - Express.js
 
-**Database**
+### Database
 - MongoDB
 - Mongoose
 
-**Authentication**
+### Authentication
 - JSON Web Token (JWT)
 - bcryptjs
 
-**Development Tools**
+### Development Tools
 - Visual Studio Code
 - Git and GitHub
-- Code0 VS Code Extension
+- CodeZero VS Code Extension
+- GitHub Copilot CLI
 
 ## 🏗️ Project Structure
 
@@ -52,7 +53,8 @@ ExpenseTracker/
 │       ├── App.jsx
 │       ├── App.css
 │       ├── index.css
-│       └── main.jsx
+│       ├── main.jsx
+│       └── assets/
 │
 ├── models/
 │   ├── User.js
@@ -64,8 +66,12 @@ ExpenseTracker/
 │   ├── expenseRoutes.js
 │   └── budgetRoutes.js
 │
+├── screenshots/
+│   └── dashboard.png
+│
 ├── server.js
 ├── package.json
+├── package-lock.json
 ├── .gitignore
 └── README.md
 ```
@@ -152,11 +158,35 @@ npm run build
 
 ![Expense Tracker Dashboard](screenshots/dashboard.png)
 
-## 🤖 AI-Assisted Development – Code0
+## 🤖 AI-Assisted Development – CodeZero
 
-Code0 was used as an AI-assisted development tool during this project.
+CodeZero was used as an AI-assisted development tool during this project to understand the project architecture and analyze the existing codebase.
 
-The following section will document 3–5 actual Code0 activities, including the prompts used, how Code0 helped, what was independently verified, and the outcome.
+### Activity 1: Project Architecture Analysis
+
+**Task:** Analyze the Monthly Budget Planner and Expense Tracker project.
+
+**Prompt:**
+
+"Analyze my Monthly Budget Planner and Expense Tracker project. Explain the React frontend, Node.js and Express backend, MongoDB models and database connection, user authentication, and monthly budget and expense management. Identify the important files responsible for each feature. Do not modify any files. Only analyze the existing project and explain your findings."
+
+**How CodeZero helped:**
+- Analyzed the existing project structure.
+- Identified important frontend and backend files.
+- Explained the React frontend and Express backend architecture.
+- Explained MongoDB models and database relationships.
+- Described JWT authentication and password hashing.
+- Explained monthly budget allocation, automatic saving, and expense management.
+
+**Independent Verification:**
+- Reviewed the identified project files.
+- Checked the frontend and backend implementation.
+- Confirmed that the React production build completed successfully using `npm run build`.
+
+**Outcome:**
+Gained a better understanding of the complete MERN application architecture and the responsibilities of its main files.
+
+**Code Changes:** None. This activity was analysis-only.
 
 ## 👩‍💻 Author
 
