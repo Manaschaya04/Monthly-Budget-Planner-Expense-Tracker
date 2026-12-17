@@ -148,7 +148,9 @@ npm run build
 
 ## 🖼️ Screenshots
 
-Screenshots of the application will be added here.
+### Monthly Budget Planner Dashboard
+
+![Expense Tracker Dashboard](screenshots/dashboard.png)
 
 ## 🤖 AI-Assisted Development – Code0
 
