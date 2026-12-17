@@ -1,4 +1,3 @@
-
 # 🌷 Monthly Budget Planner & Expense Tracker
 
 A MERN stack application that helps users plan their monthly income, allocate budgets across categories, track daily expenses, and monitor their savings.
@@ -128,72 +127,4 @@ Open another terminal and navigate to the client folder:
 
 ```bash
 cd client
-npm install
-```
-
-### 7. Start the frontend application
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed by Vite, usually:
-
-```text
-http://localhost:5173
-```
-
-## 🧪 Production Build
-
-To create a production build of the frontend:
-
-```bash
-cd client
-npm run build
-```
-
-## 🖼️ Screenshots
-
-### Monthly Budget Planner Dashboard
-
-![Expense Tracker Dashboard](screenshots/dashboard.png)
-
-## 🤖 AI-Assisted Development – CodeZero
-
-CodeZero was used as an AI-assisted development tool during this project to understand the project architecture and analyze the existing codebase.
-
-### Activity 1: Project Architecture Analysis
-
-**Task:** Analyze the Monthly Budget Planner and Expense Tracker project.
-
-**Prompt:**
-
-"Analyze my Monthly Budget Planner and Expense Tracker project. Explain the React frontend, Node.js and Express backend, MongoDB models and database connection, user authentication, and monthly budget and expense management. Identify the important files responsible for each feature. Do not modify any files. Only analyze the existing project and explain your findings."
-
-**How CodeZero helped:**
-- Analyzed the existing project structure.
-- Identified important frontend and backend files.
-- Explained the React frontend and Express backend architecture.
-- Explained MongoDB models and database relationships.
-- Described JWT authentication and password hashing.
-- Explained monthly budget allocation, automatic saving, and expense management.
-
-**Independent Verification:**
-- Reviewed the identified project files.
-- Checked the frontend and backend implementation.
-- Confirmed that the React production build completed successfully using `npm run build`.
-
-**Outcome:**
-Gained a better understanding of the complete MERN application architecture and the responsibilities of its main files.
-
-**Code Changes:** None. This activity was analysis-only.
-
-## 👩‍💻 Author
-
-**Manaschaya04**
-
-GitHub: [Manaschaya04](https://github.com/Manaschaya04)
-
-## 📌 Repository
-
-[Monthly Budget Planner & Expense Tracker](https://github.com/Manaschaya04/Monthly-Budget-Planner-Expense-Tracker)
+npm
